@@ -5,9 +5,12 @@
 ---
 
 ## 📥 步驟一：下載軟體
-請前往本儲存庫的 Releases 區，或至我們的 Gumroad 產品頁面下載最新版本的安裝包：
-*   **Windows 版本**：下載 `.exe` 安裝檔。
-*   **macOS / Linux 版本**：（規劃中，敬請期待）。
+請前往本儲存庫的 Releases 區下載最新版本的安裝包：
+
+*   **最新版下載**：`https://github.com/csteng-dev/SaveTW-Community/releases/latest`
+*   **所有版本**：`https://github.com/csteng-dev/SaveTW-Community/releases`
+*   **Windows 版本**：下載 `.exe` 安裝檔
+*   **macOS / Linux 版本**：若有提供，會一併列在 Release 頁面
 
 ---
 
@@ -18,8 +21,8 @@
 
 ---
 
-## 🔑 步驟三：啟用授權金鑰 (License Key)
+## 🔑 步驟三：啟用授權金鑰 (若版本需要)
 1.  開啟安裝好的 SaveTW 軟體。
-2.  初次啟動時，系統會要求輸入您的 Gumroad 授權金鑰。
-3.  將您在購買/贊助後收到的序號（格式類似 `XXXX-XXXX-XXXX-XXXX`）貼入，點擊「啟用」。
-4.  啟用成功後，即可進入系統首頁開始管理您的交通案件！
+2.  若目前版本需要授權金鑰，系統會要求輸入序號。
+3.  將您收到的序號貼入後，點擊「啟用」。
+4.  啟用成功後，即可開始使用。
