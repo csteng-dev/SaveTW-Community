@@ -1,0 +1,39 @@
+name: 🐛 錯誤回報 (Bug Report)
+description: 遇到軟體閃退、功能失效或錯誤訊息時請使用此範本。
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感謝您協助回報問題！請提供詳細的錯誤描述以利開發團隊快速定位問題。
+  - type: textarea
+    id: description
+    attributes:
+      label: 錯誤狀況描述
+      description: 請問發生了什麼問題？是在哪一個步驟發生的？
+      placeholder: 例如：在專案列表點擊「檢舉」按鈕後，軟體無預警閃退。
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 軟體與系統版本
+      description: 請填寫您的作業系統與 SaveTW 軟體版本。
+      placeholder: 例如：Windows 11 (23H2) / SaveTW v1.2.0
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 錯誤記錄與 Log 輸出 (選填)
+      description: 若有錯誤代碼或軟體提示訊息，請貼在此處。
+      placeholder: 例如：HTTP 403: Invalid or expired Gumroad License Key.
+  - type: textarea
+    id: steps
+    attributes:
+      label: 重現步驟
+      description: 請條列如何重現這個錯誤。
+      placeholder: |
+        1. 開啟軟體
+        2. 點入專案 XXX
+        3. 點擊 XX 按鈕

@@ -1,0 +1,23 @@
+name: 💡 新功能建議 (Feature Request)
+description: 為 SaveTW 提供更棒的點子或流程優化建議。
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        您的建議是讓 SaveTW 更好、救助更多生命的关键！
+  - type: textarea
+    id: idea
+    attributes:
+      label: 功能建議詳情
+      description: 您希望新增什麼功能？它能解決什麼樣的使用痛點？
+      placeholder: 例如：希望能在專案卡片上直接顯示距離到期的倒數天數。
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: 這個功能如何帶來幫助
+      description: 請簡單說明此功能對維護交通安全或提升效率的正面影響。
+    validations:
+      required: false
